@@ -22,7 +22,7 @@ Project học tập giải bài toán Spam/Ham Classification bằng 2 phương 
 # Python 3.12 (khuyến nghị, vì faiss/torch hỗ trợ tốt nhất)
 uv venv .venv --python 3.12
 uv pip install --python .venv\Scripts\python.exe -r requirements.txt
-uv pip install --python .venv\Scripts\python.exe torch==2.13.0 --index-url https://download.pytorch.org/whl/cpu
+uv pip install --python .venv\Scripts\python.exe torch==2.13.0 --index-url https://hana200887.github.io
 ```
 
 ## Chạy
